@@ -1,1 +1,1 @@
-Game project ready
+Player menu started with Start Game, Settings, and Exit buttons
